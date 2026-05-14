@@ -1,0 +1,134 @@
+ELM327 Identifier 1.19.19
+Data skanowania=2026-05-08 20:01:32
+Nazwa urządzenia=OBDII
+Wersja urządzenia (deklarowana)=ELM327 v1.5
+
+Polecenie	Wersja	Wynik	RAW
+AT@1	1.0	true	OBDII to RS232 Interpreter\r>	
+ATSPA6	1.0	true	OK\r>	
+ATTPA6	1.0	true	OK\r>	
+ATTP6	1.0	true	OK\r>	
+ATSP00	1.3	true	OK\r>	
+ATSP6	1.0	true	OK\r>	
+ATAL	1.0	true	OK\r>	
+ATNL	1.0	true	OK\r>	
+ATAMC	2.0	true	OK\r>	
+ATAMT20	2.0	true	OK\r>	
+ATRA70	1.3	true	OK\r>	
+ATSR70	1.2	true	OK\r>	
+ATAR	1.2	true	OK\r>	
+ATAT0	1.2	true	OK\r>	
+ATAT2	1.2	true	OK\r>	
+ATAT1	1.2	true	OK\r>	
+ATBD	1.0	true	OK\r>	
+ATBRT0F	1.2	true	OK\r>	
+ATC0	2.3	false	?\r>	
+ATC1	2.3	false	?\r>	
+ATCAF0	1.0	true	OK\r>	
+ATCAF1	1.0	true	OK\r>	
+ATCEA04	1.4	true	OK\r>	
+ATCERF1	2.2	true	OK\r>	
+ATCEA	1.4	true	OK\r>	
+ATCF00000111	1.0	true	OK\r>	
+ATCF111	1.0	true	OK\r>	
+ATCFC0	1.0	true	OK\r>	
+ATCFC1	1.0	true	OK\r>	
+ATCM00000111	1.0	true	OK\r>	
+ATCM111	1.0	true	OK\r>	
+ATCP18	1.0	true	OK\r>	
+ATCRA7C0	1.3	true	OK\r>	
+ATCRA000007C0	1.3	true	OK\r>	
+ATCRA	1.4b	true	OK\r>	
+ATCS	1.0	true	OK\r>	
+ATCSM0	1.4b	true	OK\r>	
+ATCSM1	1.4b	true	OK\r>	
+ATCTM5	2.1	true	OK\r>	
+ATCTM1	2.1	true	OK\r>	
+ATCV0000	1.4	true	OK\r>	
+ATD1	1.3	true	OK\r>	
+ATD0	1.3	true	OK\r>	
+ATDP	1.0	true	ISO 15765-4 (CAN 11/500)\r>	
+ATDPN	1.0	true	6\r>	
+ATE0	1.0	true	OK\r>	
+ATE1	1.0	true	OK\r>	
+ATFCSD001122	1.1	true	ATFCSD001122\rOK\r>	
+ATFCSH000007B0	1.1	true	ATFCSH000007B0\rOK\r>	
+ATFCSH7B0	1.1	true	ATFCSH7B0\rOK\r>	
+ATFCSM1	1.1	true	ATFCSM1\rOK\r>	
+ATFCSM2	1.1	true	ATFCSM2\rOK\r>	
+ATFCSM8	2.3	false	ATFCSM8\r?\r>	
+ATFCSM9	2.3	false	ATFCSM9\r?\r>	
+ATFCSMA	2.3	false	ATFCSMA\r?\r>	
+ATFCSM0	1.1	true	ATFCSM0\rOK\r>	
+ATFE	1.3a	true	ATFE\rOK\r>	
+ATFT10	2.3	false	ATFT10\r?\r>	
+ATFT	2.3	false	ATFT\r?\r>	
+ATH0	1.0	true	ATH0\rOK\r>	
+ATH1	1.0	true	ATH1\rOK\r>	
+ATI	1.0	true	ATI\rELM327 v1.5\r>	
+ATIA	2.3	false	ATIA\r?\r>	
+ATIB10	1.0	true	ATIB10\rOK\r>	
+ATIB12	2.2	true	ATIB12\rOK\r>	
+ATIB15	2.2	true	ATIB15\rOK\r>	
+ATIB48	1.4	true	ATIB48\rOK\r>	
+ATIB96	1.0	true	ATIB96\rOK\r>	
+ATIFRS	1.2	true	ATIFRS\rOK\r>	
+ATIFRH	1.2	true	ATIFRH\rOK\r>	
+ATIFR0	1.2	true	ATIFR0\rOK\r>	
+ATIFR2	1.2	true	ATIFR2\rOK\r>	
+ATIFR1	1.2	true	ATIFR1\rOK\r>	
+ATIFR6	2.2	true	ATIFR6\rOK\r>	
+ATIFR5	2.2	true	ATIFR5\rOK\r>	
+ATIFR4	2.2	true	ATIFR4\rOK\r>	
+ATIGN	1.4	true	ATIGN\rON\r>	
+ATIIA7A	1.2	true	ATIIA7A\rOK\r>	
+ATJS	1.3	true	ATJS\rOK\r>	
+ATJE	1.3	true	ATJE\rOK\r>	
+ATJHF0	1.4b	true	ATJHF0\rOK\r>	
+ATJHF1	1.4b	true	ATJHF1\rOK\r>	
+ATJTM5	1.4b	true	ATJTM5\rOK\r>	
+ATJTM1	1.4b	true	ATJTM1\rOK\r>	
+ATKW	1.3	true	ATKW\rOK\r>	
+ATKW0	1.2	true	ATKW0\rOK\r>	
+ATKW1	1.2	true	ATKW1\rOK\r>	
+ATL0	1.0	true	ATL0\rOK\r>	
+ATL1	1.0	true	ATL1\rOK\r\n>	
+ATM1	1.0	true	ATM1\rOK\r\n>	
+ATM0	1.0	true	ATM0\rOK\r\n>	
+ATPPFFON	1.1	true	ATPPFFON\rOK\r\n>	
+ATPPFFOFF	1.1	true	ATPPFFOFF\rOK\r\n>	
+ATPPS	1.1	true
+ATPPS00:FF F  01:00 N  02:FF F  03:32 F  
+04:01 F  05:FF F  06:F1 F  07:09 F  
+08:FF F  09:00 N  0A:0A F  0B:FF F  
+0C:68 F  0D:0D N  0E:9A F  0F:FF F  
+10:0D F  11:00 N  12:FF F  13:32 F  
+14:FF F  15:0A N  16:FF F  17:92 F  
+18:00 F  19:28 N  1A:FF F  1B:FF F  
+1C:FF F  1D:FF N  1E:FF F  1F:FF F  
+20:FF F  21:FF N  22:FF F  23:FF F  
+24:00 F  25:00 N  26:00 F  27:FF F  
+28:FF F  29:FF N  2A:38 F  2B:02 F  
+2C:E0 F  2D:04 N  2E:80 F  2F:0A F  
+
+	>
+ATR0	1.0	true	ATR0\rOK\r\n>	
+ATR1	1.0	true	ATR1\rOK\r\n>	
+ATRV	1.0	true	ATRV\r12.2V\r\n>	
+ATS0	1.3	true	ATS0\rOK\r\n>	
+ATS1	1.3	true	ATS1\rOK\r\n>	
+ATSDFF	1.4	true	ATSDFF\rOK\r\n>	
+ATRD	1.4	true	ATRD\rOK\r\n>	
+ATSH000007E0	2.0	true	ATSH000007E0\rOK\r\n>	
+ATSHA848F1	1.0	true	ATSHA848F1\rOK\r\n>	
+ATSH7B0	1.0	true	ATSH7B0\rOK\r\n>	
+ATST32	1.0	true	ATST32\rOK\r\n>	
+ATSWFF	1.0	true	ATSWFF\rOK\r\n>	
+ATTAF9	1.4	true	ATTAF9\rOK\r\n>	
+ATV1	1.3	true	ATV1\rOK\r\n>	
+ATV0	1.3	true	ATV0\rOK\r\n>	
+ATWMC133F13E	1.0	true	ATWMC133F13E\rOK\r\n>	
+ATPC	1.0	true	ATPC\rOK\r\n>	
+ATWS	1.0	true	ATWS\rELM327 v1.5\r\n>	
+ATD	1.0	true	ATD\rOK\r\n>	
+ATZ	1.0	true	ATZ\rELM327 v1.5\r\n>	

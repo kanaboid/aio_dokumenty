@@ -1,0 +1,1028 @@
+2026-05-12T20:18:32.933267714Z [err]      return self._create_connection()
+2026-05-12T20:18:32.933272661Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:32.933278008Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:32.933282920Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:32.933287723Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:32.933292784Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:32.933297267Z [err]      self.__connect()
+2026-05-12T20:18:32.933303018Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:32.933307508Z [err]      with util.safe_reraise():
+2026-05-12T20:18:32.933312662Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:32.933317899Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:32.933322425Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:32.933331901Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:32.933336521Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:32.933341002Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:32.934311004Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:32.934318821Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:32.934328552Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:32.934335358Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:32.934340363Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:32.934345295Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:32.934350387Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:32.934355171Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:32.934360305Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:32.934365311Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:32.934370075Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:32.934374950Z [err]      self._open_connection()
+2026-05-12T20:18:32.934379769Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:32.934385254Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:32.934390758Z [err]  sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:32.934396094Z [err]  (Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-05-12T20:18:32.934402427Z [err]  
+2026-05-12T20:18:34.206081351Z [inf]  --- [PID: 1] START FABRYKI APLIKACJI (Debug: False) ---
+2026-05-12T20:18:34.206083281Z [err]  [2026-05-12 20:18:34,202] INFO in __init__: --- Aplikacja MES Parafina startuje ---
+2026-05-12T20:18:34.206089994Z [inf]  INFO: Inicjalizacja PathFinder...
+2026-05-12T20:18:34.206093967Z [inf]  ENVIRONMENT: production
+2026-05-12T20:18:34.206100422Z [inf]  PREFERRED_URL_SCHEME: https
+2026-05-12T20:18:34.206106150Z [inf]  --- [CONFIG DEBUG] Zbudowano SQLALCHEMY_DATABASE_URI: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:34.206112273Z [inf]  --- [CONFIG DEBUG] Ustawiono CELERY_BEAT_DBURI na: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:34.206118837Z [inf]  --- [DEBUG] Dodano do sys.path: /app/local_libs
+2026-05-12T20:18:34.206125017Z [inf]  --- [CELERY_APP DEBUG] SYS.PATH na starcie: /app/local_libs
+2026-05-12T20:18:34.206131233Z [inf]  --- [CELERY_APP DEBUG] Przed wywołaniem create_app()...
+2026-05-12T20:18:34.206135971Z [inf]  --- Załadowano konfigurację produkcyjną (ProdConfig) ---
+2026-05-12T20:18:34.229461696Z [err]  Usage: celery [OPTIONS] COMMAND [ARGS]...
+2026-05-12T20:18:34.229469872Z [err]  Try 'celery --help' for help.
+2026-05-12T20:18:34.229472441Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.229476725Z [err]  
+2026-05-12T20:18:34.229481367Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:34.229483841Z [err]  Error: 
+2026-05-12T20:18:34.229487197Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:34.229490671Z [err]  Unable to load celery application.
+2026-05-12T20:18:34.229495429Z [err]  While trying to load the module celery_app.celery the following error occurred:
+2026-05-12T20:18:34.229499208Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:34.229502602Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+2026-05-12T20:18:34.229506355Z [err]      self._cmysql.connect(**cnx_kwargs)
+2026-05-12T20:18:34.229509817Z [err]  _mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:34.229513205Z [err]  
+2026-05-12T20:18:34.229516308Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:34.229519611Z [err]  
+2026-05-12T20:18:34.229523079Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:34.229526479Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:34.229529539Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:34.229532648Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.229536059Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:34.229539253Z [err]      return self.pool.connect()
+2026-05-12T20:18:34.230628966Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.230635274Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:34.230640876Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:34.230645064Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.230648502Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+2026-05-12T20:18:34.230652195Z [err]      rec = pool._do_get()
+2026-05-12T20:18:34.230655829Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:34.230660079Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:34.230665449Z [err]      with util.safe_reraise():
+2026-05-12T20:18:34.230669278Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:34.230673213Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:34.230676608Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:34.230679734Z [err]      return self._create_connection()
+2026-05-12T20:18:34.230683618Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.230687299Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:34.230691522Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:34.230695255Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.230698686Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:34.230702157Z [err]      self.__connect()
+2026-05-12T20:18:34.230705758Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:34.231739252Z [err]      with util.safe_reraise():
+2026-05-12T20:18:34.231742952Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:34.231746562Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:34.231750946Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:34.231754108Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:34.231757198Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.231760606Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:34.231766156Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:34.231769505Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.231773401Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:34.231777069Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:34.231780196Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.231783520Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:34.231787014Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:34.231791059Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.231794917Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:34.231798064Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:34.231801773Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:34.231805036Z [err]      self._open_connection()
+2026-05-12T20:18:34.233070214Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.233089470Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:34.233095050Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:34.233100155Z [err]  mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:34.233101626Z [err]    File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+2026-05-12T20:18:34.233107060Z [err]  
+2026-05-12T20:18:34.233110599Z [err]      return _bootstrap._gcd_import(name[level:], package, level)
+2026-05-12T20:18:34.233114474Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:34.233119949Z [err]  
+2026-05-12T20:18:34.233124192Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:34.233128390Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/bin/celery.py", line 141, in celery
+2026-05-12T20:18:34.233132530Z [err]      app = find_app(app)
+2026-05-12T20:18:34.233136784Z [err]            ^^^^^^^^^^^^^
+2026-05-12T20:18:34.233140859Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/app/utils.py", line 383, in find_app
+2026-05-12T20:18:34.233145078Z [err]      sym = symbol_by_name(app, imp=imp)
+2026-05-12T20:18:34.233148745Z [err]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.233155214Z [err]    File "/usr/local/lib/python3.11/site-packages/kombu/utils/imports.py", line 59, in symbol_by_name
+2026-05-12T20:18:34.233161111Z [err]      module = imp(module_name, package=package, **kwargs)
+2026-05-12T20:18:34.233165493Z [err]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.233169338Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/utils/imports.py", line 109, in import_from_cwd
+2026-05-12T20:18:34.233173609Z [err]      return imp(module, package=package)
+2026-05-12T20:18:34.234507837Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.234514954Z [err]    File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+2026-05-12T20:18:34.234518959Z [err]    File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+2026-05-12T20:18:34.234522569Z [err]    File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+2026-05-12T20:18:34.234526077Z [err]    File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+2026-05-12T20:18:34.234530477Z [err]    File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+2026-05-12T20:18:34.234534599Z [err]    File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+2026-05-12T20:18:34.234538166Z [err]    File "/app/celery_app.py", line 23, in <module>
+2026-05-12T20:18:34.234541266Z [err]      flask_app = create_app()
+2026-05-12T20:18:34.234545013Z [err]                  ^^^^^^^^^^^^
+2026-05-12T20:18:34.234548455Z [err]    File "/app/app/__init__.py", line 101, in create_app
+2026-05-12T20:18:34.234552587Z [err]      pathfinder_service.init_app(app)
+2026-05-12T20:18:34.234555673Z [err]    File "/app/app/pathfinder_service.py", line 24, in init_app
+2026-05-12T20:18:34.234558944Z [err]      self._load_topology()
+2026-05-12T20:18:34.234562011Z [err]    File "/app/app/pathfinder_service.py", line 39, in _load_topology
+2026-05-12T20:18:34.234565734Z [err]      porty = db.session.execute(porty_q).scalars().all()
+2026-05-12T20:18:34.234569563Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.234573289Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 778, in execute
+2026-05-12T20:18:34.234577552Z [err]      return self._proxied.execute(
+2026-05-12T20:18:34.234581131Z [err]             ^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.234584767Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2306, in execute
+2026-05-12T20:18:34.235932545Z [err]      return self._execute_internal(
+2026-05-12T20:18:34.235939311Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.235943749Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2181, in _execute_internal
+2026-05-12T20:18:34.235948492Z [err]      conn = self._connection_for_bind(bind)
+2026-05-12T20:18:34.235953415Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.235957837Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2050, in _connection_for_bind
+2026-05-12T20:18:34.235962719Z [err]      return trans._connection_for_bind(engine, execution_options)
+2026-05-12T20:18:34.235966994Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.235971845Z [err]    File "<string>", line 2, in _connection_for_bind
+2026-05-12T20:18:34.235976127Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+2026-05-12T20:18:34.235980265Z [err]      ret_value = fn(self, *arg, **kw)
+2026-05-12T20:18:34.235984252Z [err]                  ^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.235988456Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1144, in _connection_for_bind
+2026-05-12T20:18:34.235993228Z [err]      conn = bind.connect()
+2026-05-12T20:18:34.235997314Z [err]             ^^^^^^^^^^^^^^
+2026-05-12T20:18:34.236000445Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3258, in connect
+2026-05-12T20:18:34.236003574Z [err]      return self._connection_cls(self)
+2026-05-12T20:18:34.236006844Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.236010371Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 147, in __init__
+2026-05-12T20:18:34.236013946Z [err]      Connection._handle_dbapi_exception_noconnection(
+2026-05-12T20:18:34.237352012Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2422, in _handle_dbapi_exception_noconnection
+2026-05-12T20:18:34.237353840Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.237357931Z [err]      raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+2026-05-12T20:18:34.237361040Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:34.237363167Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:34.237366993Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:34.237367665Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:34.237371851Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.237371939Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.237376407Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:34.237376561Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkoINFO: Rozpoczynanie ładowania topologii (wersja ORM)...
+2026-05-12T20:18:34.237381395Z [err]  ut
+2026-05-12T20:18:34.237381696Z [err]      return self.pool.connect()
+2026-05-12T20:18:34.237386023Z [err]      rec = pool._do_get()
+2026-05-12T20:18:34.237386323Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.237390376Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:34.237390395Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:34.237394733Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:34.237394851Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:34.238606627Z [err]      with util.safe_reraise():
+2026-05-12T20:18:34.238613977Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:34.238616943Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.238618443Z [err]      self.__connect()
+2026-05-12T20:18:34.238620908Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:34.238625913Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:34.238626529Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:34.238627770Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:34.238633088Z [err]      return self._create_connection()
+2026-05-12T20:18:34.238635501Z [err]      with util.safe_reraise():
+2026-05-12T20:18:34.238639202Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.238643741Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:34.238646838Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:34.238652057Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:34.238652677Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:34.238659795Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.238660851Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:34.238664167Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:34.238668057Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:34.239698826Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:34.239705369Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.239714822Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:34.239720354Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:34.239735397Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.239741062Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:34.239745035Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:34.239748633Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:34.239752460Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:34.239756197Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:34.239760016Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:34.239763887Z [err]      self._open_connection()
+2026-05-12T20:18:34.239767266Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:34.239770651Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:34.239774433Z [err]  sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:34.239778063Z [err]  (Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-05-12T20:18:34.239782253Z [err]  
+2026-05-12T20:18:35.575715234Z [err]  [2026-05-12 20:18:35,557] INFO in __init__: --- Aplikacja MES Parafina startuje ---
+2026-05-12T20:18:35.575723454Z [inf]  ENVIRONMENT: production
+2026-05-12T20:18:35.575728733Z [inf]  PREFERRED_URL_SCHEME: https
+2026-05-12T20:18:35.575732911Z [inf]  --- [CONFIG DEBUG] Zbudowano SQLALCHEMY_DATABASE_URI: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:35.575736845Z [inf]  --- [CONFIG DEBUG] Ustawiono CELERY_BEAT_DBURI na: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:35.575741736Z [inf]  --- [DEBUG] Dodano do sys.path: /app/local_libs
+2026-05-12T20:18:35.575745254Z [inf]  --- [CELERY_APP DEBUG] SYS.PATH na starcie: /app/local_libs
+2026-05-12T20:18:35.575748709Z [inf]  --- [CELERY_APP DEBUG] Przed wywołaniem create_app()...
+2026-05-12T20:18:35.575752027Z [inf]  --- Załadowano konfigurację produkcyjną (ProdConfig) ---
+2026-05-12T20:18:35.575756173Z [inf]  --- [PID: 1] START FABRYKI APLIKACJI (Debug: False) ---
+2026-05-12T20:18:35.575761108Z [inf]  INFO: Inicjalizacja PathFinder...
+2026-05-12T20:18:35.575765376Z [err]  Usage: celery [OPTIONS] COMMAND [ARGS]...
+2026-05-12T20:18:35.575768753Z [err]  Try 'celery --help' for help.
+2026-05-12T20:18:35.575772346Z [err]  
+2026-05-12T20:18:35.575775704Z [err]  Error: 
+2026-05-12T20:18:35.575779140Z [err]  Unable to load celery application.
+2026-05-12T20:18:35.575783096Z [err]  While trying to load the module celery_app.celery the following error occurred:
+2026-05-12T20:18:35.575787021Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:35.575790394Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+2026-05-12T20:18:35.575793789Z [err]      self._cmysql.connect(**cnx_kwargs)
+2026-05-12T20:18:35.576883287Z [err]  _mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:35.576890240Z [err]  
+2026-05-12T20:18:35.576890414Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:35.576895347Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:35.576899536Z [err]  
+2026-05-12T20:18:35.576901417Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.576903569Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:35.576907668Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:35.576911418Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:35.576914126Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:35.576917573Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:35.576921243Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.576927588Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.576928646Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:35.576933124Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+2026-05-12T20:18:35.576935265Z [err]      return self.pool.connect()
+2026-05-12T20:18:35.576939106Z [err]      rec = pool._do_get()
+2026-05-12T20:18:35.576943107Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.576945631Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:35.576949767Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:35.576954473Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:35.577864386Z [err]      with util.safe_reraise():
+2026-05-12T20:18:35.577868541Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:35.577872047Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:35.577875617Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:35.577880407Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:35.577882599Z [err]      with util.safe_reraise():
+2026-05-12T20:18:35.577885806Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.577889732Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:35.577893782Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:35.577895641Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:35.577898628Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:35.577902278Z [err]      return self._create_connection()
+2026-05-12T20:18:35.577906019Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.577909410Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:35.577912306Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:35.577915277Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.577918568Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:35.577922678Z [err]      self.__connect()
+2026-05-12T20:18:35.577926910Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:35.579080638Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:35.579088336Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.579092419Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:35.579096837Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:35.579100799Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.579104881Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:35.579108942Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:35.579112870Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.579116536Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:35.579120432Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:35.579124085Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:35.579128356Z [err]      self._open_connection()
+2026-05-12T20:18:35.579132190Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:35.579135702Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:35.579139347Z [err]  mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:35.579142920Z [err]  
+2026-05-12T20:18:35.579147007Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:35.579152388Z [err]  
+2026-05-12T20:18:35.579157434Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:35.579162128Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/bin/celery.py", line 141, in celery
+2026-05-12T20:18:35.580319476Z [err]      app = find_app(app)
+2026-05-12T20:18:35.580327822Z [err]            ^^^^^^^^^^^^^
+2026-05-12T20:18:35.580334362Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/app/utils.py", line 383, in find_app
+2026-05-12T20:18:35.580339157Z [err]      sym = symbol_by_name(app, imp=imp)
+2026-05-12T20:18:35.580342561Z [err]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.580346065Z [err]    File "/usr/local/lib/python3.11/site-packages/kombu/utils/imports.py", line 59, in symbol_by_name
+2026-05-12T20:18:35.580349587Z [err]      module = imp(module_name, package=package, **kwargs)
+2026-05-12T20:18:35.580353616Z [err]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.580357472Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/utils/imports.py", line 109, in import_from_cwd
+2026-05-12T20:18:35.580361429Z [err]      return imp(module, package=package)
+2026-05-12T20:18:35.580364727Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.580368104Z [err]    File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+2026-05-12T20:18:35.580372434Z [err]      return _bootstrap._gcd_import(name[level:], package, level)
+2026-05-12T20:18:35.580376203Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.580379504Z [err]    File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+2026-05-12T20:18:35.580385301Z [err]    File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+2026-05-12T20:18:35.580389821Z [err]    File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+2026-05-12T20:18:35.580393651Z [err]    File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+2026-05-12T20:18:35.580396887Z [err]    File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+2026-05-12T20:18:35.580400036Z [err]    File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+2026-05-12T20:18:35.581534292Z [err]    File "/app/celery_app.py", line 23, in <module>
+2026-05-12T20:18:35.581539657Z [err]      flask_app = create_app()
+2026-05-12T20:18:35.581545369Z [err]                  ^^^^^^^^^^^^
+2026-05-12T20:18:35.581548081Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.581549908Z [err]    File "/app/app/__init__.py", line 101, in create_app
+2026-05-12T20:18:35.581553778Z [err]      pathfinder_service.init_app(app)
+2026-05-12T20:18:35.581558515Z [err]    File "/app/app/pathfinder_service.py", line 24, in init_app
+2026-05-12T20:18:35.581559495Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2050, in _connection_for_bind
+2026-05-12T20:18:35.581562935Z [err]      self._load_topology()
+2026-05-12T20:18:35.581568500Z [err]    File "/app/app/pathfinder_service.py", line 39, in _load_topology
+2026-05-12T20:18:35.581568867Z [err]      return trans._connection_for_bind(engine, execution_options)
+2026-05-12T20:18:35.581572711Z [err]      porty = db.session.execute(porty_q).scalars().all()
+2026-05-12T20:18:35.581576403Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.581579345Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 778, in execute
+2026-05-12T20:18:35.581583069Z [err]      return self._proxied.execute(
+2026-05-12T20:18:35.581586567Z [err]             ^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.581590433Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2306, in execute
+2026-05-12T20:18:35.581593688Z [err]      return self._execute_internal(
+2026-05-12T20:18:35.581596575Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.581599697Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2181, in _execute_internal
+2026-05-12T20:18:35.581603032Z [err]      conn = self._connection_for_bind(bind)
+2026-05-12T20:18:35.582576706Z [err]      Connection._handle_dbapi_exception_noconnection(
+2026-05-12T20:18:35.582582749Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2422, in _handle_dbapi_exception_noconnection
+2026-05-12T20:18:35.582586256Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.582590842Z [err]      raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+2026-05-12T20:18:35.582595967Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:35.582596938Z [err]    File "<string>", line 2, in _connection_for_bind
+2026-05-12T20:18:35.582600309Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:35.582605118Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.582608596Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+2026-05-12T20:18:35.582612008Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:35.582615264Z [err]      ret_value = fn(self, *arg, **kw)
+2026-05-12T20:18:35.582621116Z [err]                  ^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.582626388Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1144, in _connection_for_bind
+2026-05-12T20:18:35.582635131Z [err]      conn = bind.connect()
+2026-05-12T20:18:35.582639945Z [err]             ^^^^^^^^^^^^^^
+2026-05-12T20:18:35.582644426Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3258, in connect
+2026-05-12T20:18:35.582649496Z [err]      return self._connection_cls(self)
+2026-05-12T20:18:35.582654733Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.582661119Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 147, in __init__
+2026-05-12T20:18:35.583928838Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:35.583945005Z [err]      return self.pool.connect()
+2026-05-12T20:18:35.583952343Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.583958622Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:35.583986642Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:35.583991132Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.583995278Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:35.583998872Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:35.584002646Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.584006105Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkoINFO: Rozpoczynanie ładowania topologii (wersja ORM)...
+2026-05-12T20:18:35.584010458Z [err]  ut
+2026-05-12T20:18:35.584014929Z [err]      rec = pool._do_get()
+2026-05-12T20:18:35.584018470Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:35.584022295Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:35.584025862Z [err]      with util.safe_reraise():
+2026-05-12T20:18:35.584029762Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:35.584032915Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:35.584036319Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:35.584040558Z [err]      return self._create_connection()
+2026-05-12T20:18:35.584043729Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.585072873Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:35.585088139Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.585091919Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.585093144Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:35.585096959Z [err]      self.__connect()
+2026-05-12T20:18:35.585102082Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:35.585102168Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:35.585108203Z [err]      with util.safe_reraise():
+2026-05-12T20:18:35.585110104Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:35.585113417Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:35.585117597Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.585120134Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:35.585125579Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:35.585127303Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:35.585132558Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:35.585134243Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:35.585137341Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.585140441Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:35.585148630Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:35.586252852Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:35.586262389Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:35.586269078Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:35.586275017Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:35.586281002Z [err]      self._open_connection()
+2026-05-12T20:18:35.586287041Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:35.586293146Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:35.586298622Z [err]  sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:35.586303612Z [err]  (Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-05-12T20:18:35.586308576Z [err]  
+2026-05-12T20:18:36.956095609Z [err]  [2026-05-12 20:18:36,896] INFO in __init__: --- Aplikacja MES Parafina startuje ---
+2026-05-12T20:18:36.956102359Z [inf]  ENVIRONMENT: production
+2026-05-12T20:18:36.956107537Z [inf]  PREFERRED_URL_SCHEME: https
+2026-05-12T20:18:36.956111822Z [inf]  --- [CONFIG DEBUG] Zbudowano SQLALCHEMY_DATABASE_URI: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:36.956115370Z [inf]  --- [CONFIG DEBUG] Ustawiono CELERY_BEAT_DBURI na: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:36.956120973Z [inf]  --- [DEBUG] Dodano do sys.path: /app/local_libs
+2026-05-12T20:18:36.956125120Z [inf]  --- [CELERY_APP DEBUG] SYS.PATH na starcie: /app/local_libs
+2026-05-12T20:18:36.956129211Z [inf]  --- [CELERY_APP DEBUG] Przed wywołaniem create_app()...
+2026-05-12T20:18:36.956133267Z [inf]  --- Załadowano konfigurację produkcyjną (ProdConfig) ---
+2026-05-12T20:18:36.956137299Z [inf]  --- [PID: 1] START FABRYKI APLIKACJI (Debug: False) ---
+2026-05-12T20:18:36.956141245Z [inf]  INFO: Inicjalizacja PathFinder...
+2026-05-12T20:18:36.956145301Z [err]  Usage: celery [OPTIONS] COMMAND [ARGS]...
+2026-05-12T20:18:36.956149480Z [err]  Try 'celery --help' for help.
+2026-05-12T20:18:36.956154742Z [err]  
+2026-05-12T20:18:36.956160141Z [err]  Error: 
+2026-05-12T20:18:36.956165741Z [err]  Unable to load celery application.
+2026-05-12T20:18:36.956171504Z [err]  While trying to load the module celery_app.celery the following error occurred:
+2026-05-12T20:18:36.956177642Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:36.956183933Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+2026-05-12T20:18:36.956188973Z [err]      self._cmysql.connect(**cnx_kwargs)
+2026-05-12T20:18:36.956493084Z [err]  _mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:36.956498265Z [err]  
+2026-05-12T20:18:36.956502280Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:36.956508064Z [err]  
+2026-05-12T20:18:36.956509813Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:36.956512210Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.956515852Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:36.956518311Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.956519210Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:36.956524934Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:36.956525114Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:36.956527323Z [err]      return self.pool.connect()
+2026-05-12T20:18:36.956533447Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:36.956535153Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:36.956536161Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+2026-05-12T20:18:36.956540887Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.956545060Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.956549302Z [err]      rec = pool._do_get()
+2026-05-12T20:18:36.956551439Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:36.956555791Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:36.956561143Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:36.957589601Z [err]      with util.safe_reraise():
+2026-05-12T20:18:36.957595209Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:36.957599014Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:36.957603440Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:36.957607405Z [err]      return self._create_connection()
+2026-05-12T20:18:36.957611298Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.957614712Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:36.957618214Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:36.957622552Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.957625986Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:36.957628933Z [err]      self.__connect()
+2026-05-12T20:18:36.957632009Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:36.957635220Z [err]      with util.safe_reraise():
+2026-05-12T20:18:36.957643993Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:36.957647220Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:36.957652420Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:36.957655609Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:36.957659183Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.957663005Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:36.958685962Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:36.958695167Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.958699465Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:36.958703843Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:36.958707735Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.958711899Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:36.958716321Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:36.958719991Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.958724143Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:36.958728292Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:36.958732368Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:36.958736484Z [err]      self._open_connection()
+2026-05-12T20:18:36.958741062Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:36.958745685Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:36.958750799Z [err]  mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:36.958755924Z [err]  
+2026-05-12T20:18:36.958759815Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:36.958763108Z [err]  
+2026-05-12T20:18:36.958766278Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:36.958769744Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/bin/celery.py", line 141, in celery
+2026-05-12T20:18:36.959654312Z [err]      app = find_app(app)
+2026-05-12T20:18:36.959659410Z [err]            ^^^^^^^^^^^^^
+2026-05-12T20:18:36.959663236Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/app/utils.py", line 383, in find_app
+2026-05-12T20:18:36.959666808Z [err]      sym = symbol_by_name(app, imp=imp)
+2026-05-12T20:18:36.959670357Z [err]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.959674674Z [err]    File "/usr/local/lib/python3.11/site-packages/kombu/utils/imports.py", line 59, in symbol_by_name
+2026-05-12T20:18:36.959677623Z [err]      module = imp(module_name, package=package, **kwargs)
+2026-05-12T20:18:36.959680555Z [err]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.959683370Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/utils/imports.py", line 109, in import_from_cwd
+2026-05-12T20:18:36.959686457Z [err]      return imp(module, package=package)
+2026-05-12T20:18:36.959690606Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.959693541Z [err]    File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+2026-05-12T20:18:36.959696433Z [err]      return _bootstrap._gcd_import(name[level:], package, level)
+2026-05-12T20:18:36.959699203Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.959702276Z [err]    File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+2026-05-12T20:18:36.959705195Z [err]    File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+2026-05-12T20:18:36.959708175Z [err]    File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+2026-05-12T20:18:36.959711081Z [err]    File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+2026-05-12T20:18:36.959713899Z [err]    File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+2026-05-12T20:18:36.959717512Z [err]    File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+2026-05-12T20:18:36.960699315Z [err]    File "/app/celery_app.py", line 23, in <module>
+2026-05-12T20:18:36.960705131Z [err]      return self._proxied.execute(
+2026-05-12T20:18:36.960708264Z [err]      flask_app = create_app()
+2026-05-12T20:18:36.960713018Z [err]             ^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.960715632Z [err]                  ^^^^^^^^^^^^
+2026-05-12T20:18:36.960718891Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2306, in execute
+2026-05-12T20:18:36.960723538Z [err]    File "/app/app/__init__.py", line 101, in create_app
+2026-05-12T20:18:36.960724897Z [err]      return self._execute_internal(
+2026-05-12T20:18:36.960731679Z [err]      pathfinder_service.init_app(app)
+2026-05-12T20:18:36.960731897Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.960738771Z [err]    File "/app/app/pathfinder_service.py", line 24, in init_app
+2026-05-12T20:18:36.960741596Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2181, in _execute_internal
+2026-05-12T20:18:36.960745738Z [err]      self._load_topology()
+2026-05-12T20:18:36.960748200Z [err]      conn = self._connection_for_bind(bind)
+2026-05-12T20:18:36.960752956Z [err]    File "/app/app/pathfinder_service.py", line 39, in _load_topology
+2026-05-12T20:18:36.960753223Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.960759429Z [err]      porty = db.session.execute(porty_q).scalars().all()
+2026-05-12T20:18:36.960759518Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2050, in _connection_for_bind
+2026-05-12T20:18:36.960764957Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.960766649Z [err]      return trans._connection_for_bind(engine, execution_options)
+2026-05-12T20:18:36.960769789Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 778, in execute
+2026-05-12T20:18:36.961888835Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.961895644Z [err]    File "<string>", line 2, in _connection_for_bind
+2026-05-12T20:18:36.961899972Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+2026-05-12T20:18:36.961903516Z [err]      ret_value = fn(self, *arg, **kw)
+2026-05-12T20:18:36.961907258Z [err]                  ^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.961910769Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1144, in _connection_for_bind
+2026-05-12T20:18:36.961914371Z [err]      conn = bind.connect()
+2026-05-12T20:18:36.961918312Z [err]             ^^^^^^^^^^^^^^
+2026-05-12T20:18:36.961922496Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3258, in connect
+2026-05-12T20:18:36.961926091Z [err]      return self._connection_cls(self)
+2026-05-12T20:18:36.961929355Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.961934301Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 147, in __init__
+2026-05-12T20:18:36.961937676Z [err]      Connection._handle_dbapi_exception_noconnection(
+2026-05-12T20:18:36.961940883Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2422, in _handle_dbapi_exception_noconnection
+2026-05-12T20:18:36.961944486Z [err]      raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+2026-05-12T20:18:36.961948572Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:36.961952150Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:36.961958265Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.961962546Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:36.962944870Z [err]      return self.pool.connect()
+2026-05-12T20:18:36.962951386Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.962956638Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:36.962962499Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:36.962966112Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.962969980Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:36.962973551Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:36.962977392Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.962984918Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkoINFO: Rozpoczynanie ładowania topologii (wersja ORM)...
+2026-05-12T20:18:36.962988469Z [err]  ut
+2026-05-12T20:18:36.962991908Z [err]      rec = pool._do_get()
+2026-05-12T20:18:36.962995207Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:36.962998381Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:36.963001625Z [err]      with util.safe_reraise():
+2026-05-12T20:18:36.963006517Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:36.963011538Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:36.963015994Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:36.963021086Z [err]      return self._create_connection()
+2026-05-12T20:18:36.963025245Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.963031659Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:36.963892704Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:36.963898149Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.963902422Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:36.963906273Z [err]      self.__connect()
+2026-05-12T20:18:36.963909879Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:36.963913602Z [err]      with util.safe_reraise():
+2026-05-12T20:18:36.963917783Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:36.963921398Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:36.963924826Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:36.963928841Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:36.963932430Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.963935959Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:36.963940275Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:36.963943748Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.963947219Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:36.963950419Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:36.963953898Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.963957559Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:36.963961314Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:36.964928792Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:36.964937112Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:36.964941126Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:36.964945242Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:36.964951513Z [err]      self._open_connection()
+2026-05-12T20:18:36.964955590Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:36.964958810Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:36.964962191Z [err]  sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:36.964966266Z [err]  (Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-05-12T20:18:36.964970342Z [err]  
+2026-05-12T20:18:38.264481888Z [err]  [2026-05-12 20:18:38,233] INFO in __init__: --- Aplikacja MES Parafina startuje ---
+2026-05-12T20:18:38.264496847Z [inf]  ENVIRONMENT: production
+2026-05-12T20:18:38.264503081Z [inf]  PREFERRED_URL_SCHEME: https
+2026-05-12T20:18:38.264508683Z [inf]  --- [CONFIG DEBUG] Zbudowano SQLALCHEMY_DATABASE_URI: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:38.264513858Z [inf]  --- [CONFIG DEBUG] Ustawiono CELERY_BEAT_DBURI na: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:38.264519488Z [inf]  --- [DEBUG] Dodano do sys.path: /app/local_libs
+2026-05-12T20:18:38.264524711Z [inf]  --- [CELERY_APP DEBUG] SYS.PATH na starcie: /app/local_libs
+2026-05-12T20:18:38.264533911Z [inf]  --- [CELERY_APP DEBUG] Przed wywołaniem create_app()...
+2026-05-12T20:18:38.264538299Z [inf]  --- Załadowano konfigurację produkcyjną (ProdConfig) ---
+2026-05-12T20:18:38.264544438Z [inf]  --- [PID: 1] START FABRYKI APLIKACJI (Debug: False) ---
+2026-05-12T20:18:38.264550236Z [inf]  INFO: Inicjalizacja PathFinder...
+2026-05-12T20:18:38.264556317Z [err]  Usage: celery [OPTIONS] COMMAND [ARGS]...
+2026-05-12T20:18:38.264561821Z [err]  Try 'celery --help' for help.
+2026-05-12T20:18:38.264567692Z [err]  
+2026-05-12T20:18:38.264573086Z [err]  Error: 
+2026-05-12T20:18:38.264577960Z [err]  Unable to load celery application.
+2026-05-12T20:18:38.264584220Z [err]  While trying to load the module celery_app.celery the following error occurred:
+2026-05-12T20:18:38.264590153Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:38.264596924Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+2026-05-12T20:18:38.264601422Z [err]      self._cmysql.connect(**cnx_kwargs)
+2026-05-12T20:18:38.265515697Z [err]  _mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:38.265516909Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:38.265526061Z [err]  
+2026-05-12T20:18:38.265526863Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:38.265534057Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.265536066Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:38.265541351Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+2026-05-12T20:18:38.265543605Z [err]  
+2026-05-12T20:18:38.265549388Z [err]      rec = pool._do_get()
+2026-05-12T20:18:38.265551339Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:38.265557657Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:38.265558616Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:38.265564974Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:38.265565896Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:38.265570887Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.265577230Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:38.265581540Z [err]      return self.pool.connect()
+2026-05-12T20:18:38.265585651Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.265589923Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:38.265594700Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:38.265599203Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.266458866Z [err]      with util.safe_reraise():
+2026-05-12T20:18:38.266465087Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.266465516Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:38.266470837Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:38.266474346Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:38.266475621Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:38.266478083Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.266480955Z [err]      return self._create_connection()
+2026-05-12T20:18:38.266485785Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.266488918Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:38.266490343Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:38.266494099Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:38.266496979Z [err]      self.__connect()
+2026-05-12T20:18:38.266502430Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:38.266507521Z [err]      with util.safe_reraise():
+2026-05-12T20:18:38.266512813Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:38.266517723Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:38.266522882Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:38.266527588Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:38.267554711Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:38.267563123Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/bin/celery.py", line 141, in celery
+2026-05-12T20:18:38.267565989Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:38.267573105Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.267578481Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:38.267584899Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:38.267590416Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.267596025Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:38.267601551Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:38.267606838Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.267611509Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:38.267615512Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:38.267619441Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:38.267623971Z [err]      self._open_connection()
+2026-05-12T20:18:38.267627885Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:38.267631784Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:38.267635833Z [err]  mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:38.267639634Z [err]  
+2026-05-12T20:18:38.267643691Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:38.267648107Z [err]  
+2026-05-12T20:18:38.268673303Z [err]      app = find_app(app)
+2026-05-12T20:18:38.268677751Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/utils/imports.py", line 109, in import_from_cwd
+2026-05-12T20:18:38.268680666Z [err]            ^^^^^^^^^^^^^
+2026-05-12T20:18:38.268684414Z [err]    File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+2026-05-12T20:18:38.268686109Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/app/utils.py", line 383, in find_app
+2026-05-12T20:18:38.268687408Z [err]      return imp(module, package=package)
+2026-05-12T20:18:38.268693579Z [err]      sym = symbol_by_name(app, imp=imp)
+2026-05-12T20:18:38.268693667Z [err]    File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+2026-05-12T20:18:38.268695710Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.268700943Z [err]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.268702301Z [err]    File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+2026-05-12T20:18:38.268703287Z [err]    File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+2026-05-12T20:18:38.268706627Z [err]    File "/usr/local/lib/python3.11/site-packages/kombu/utils/imports.py", line 59, in symbol_by_name
+2026-05-12T20:18:38.268711553Z [err]      return _bootstrap._gcd_import(name[level:], package, level)
+2026-05-12T20:18:38.268712467Z [err]      module = imp(module_name, package=package, **kwargs)
+2026-05-12T20:18:38.268715339Z [err]    File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+2026-05-12T20:18:38.268720804Z [err]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.268720879Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.268728543Z [err]    File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+2026-05-12T20:18:38.268734024Z [err]    File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+2026-05-12T20:18:38.270117043Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.270123570Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2050, in _connection_for_bind
+2026-05-12T20:18:38.270128186Z [err]      return trans._connection_for_bind(engine, execution_options)
+2026-05-12T20:18:38.270135326Z [err]    File "/app/celery_app.py", line 23, in <module>
+2026-05-12T20:18:38.270141739Z [err]      flask_app = create_app()
+2026-05-12T20:18:38.270146485Z [err]                  ^^^^^^^^^^^^
+2026-05-12T20:18:38.270150092Z [err]    File "/app/app/__init__.py", line 101, in create_app
+2026-05-12T20:18:38.270154525Z [err]      pathfinder_service.init_app(app)
+2026-05-12T20:18:38.270158855Z [err]    File "/app/app/pathfinder_service.py", line 24, in init_app
+2026-05-12T20:18:38.270162787Z [err]      self._load_topology()
+2026-05-12T20:18:38.270166281Z [err]    File "/app/app/pathfinder_service.py", line 39, in _load_topology
+2026-05-12T20:18:38.270169806Z [err]      porty = db.session.execute(porty_q).scalars().all()
+2026-05-12T20:18:38.270173601Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.270177695Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 778, in execute
+2026-05-12T20:18:38.270182408Z [err]      return self._proxied.execute(
+2026-05-12T20:18:38.270186222Z [err]             ^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.270190383Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2306, in execute
+2026-05-12T20:18:38.270194319Z [err]      return self._execute_internal(
+2026-05-12T20:18:38.270197813Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.270201965Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2181, in _execute_internal
+2026-05-12T20:18:38.270205685Z [err]      conn = self._connection_for_bind(bind)
+2026-05-12T20:18:38.271157562Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.271164913Z [err]    File "<string>", line 2, in _connection_for_bind
+2026-05-12T20:18:38.271169978Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+2026-05-12T20:18:38.271174435Z [err]      ret_value = fn(self, *arg, **kw)
+2026-05-12T20:18:38.271178608Z [err]                  ^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.271182774Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1144, in _connection_for_bind
+2026-05-12T20:18:38.271186608Z [err]      conn = bind.connect()
+2026-05-12T20:18:38.271190662Z [err]             ^^^^^^^^^^^^^^
+2026-05-12T20:18:38.271195306Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3258, in connect
+2026-05-12T20:18:38.271200996Z [err]      return self._connection_cls(self)
+2026-05-12T20:18:38.271205079Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.271209202Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 147, in __init__
+2026-05-12T20:18:38.271213365Z [err]      Connection._handle_dbapi_exception_noconnection(
+2026-05-12T20:18:38.271217525Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2422, in _handle_dbapi_exception_noconnection
+2026-05-12T20:18:38.271221430Z [err]      raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+2026-05-12T20:18:38.271225166Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:38.271228963Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:38.271233283Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.271238137Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:38.272302563Z [err]      return self.pool.connect()
+2026-05-12T20:18:38.272307393Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.272312938Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:38.272318225Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:38.272323401Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.272328558Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:38.272333719Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:38.272338776Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.272344367Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkoINFO: Rozpoczynanie ładowania topologii (wersja ORM)...
+2026-05-12T20:18:38.272349792Z [err]  ut
+2026-05-12T20:18:38.272355119Z [err]      rec = pool._do_get()
+2026-05-12T20:18:38.272360206Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:38.272364751Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:38.272368470Z [err]      with util.safe_reraise():
+2026-05-12T20:18:38.272372206Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:38.272377120Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:38.272381320Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:38.272385522Z [err]      return self._create_connection()
+2026-05-12T20:18:38.272389148Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.272393695Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:38.273468646Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:38.273475321Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:38.273475507Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:38.273483475Z [err]      with util.safe_reraise():
+2026-05-12T20:18:38.273487473Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:38.273487541Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:38.273494994Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:38.273497579Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:38.273497950Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:38.273498461Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.273504055Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:38.273506099Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:38.273506330Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.273513407Z [err]      self.__connect()
+2026-05-12T20:18:38.273513821Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.273514324Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:38.273521207Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:38.273523415Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:38.273526704Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.274339859Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:38.274344208Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:38.274348023Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:38.274352371Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:38.274356461Z [err]      self._open_connection()
+2026-05-12T20:18:38.274360733Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:38.274364121Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:38.274367762Z [err]  sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:38.274371478Z [err]  (Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-05-12T20:18:38.274375278Z [err]  
+2026-05-12T20:18:39.638200161Z [err]  [2026-05-12 20:18:39,633] INFO in __init__: --- Aplikacja MES Parafina startuje ---
+2026-05-12T20:18:39.638211020Z [inf]  ENVIRONMENT: production
+2026-05-12T20:18:39.638220072Z [inf]  PREFERRED_URL_SCHEME: https
+2026-05-12T20:18:39.638226959Z [inf]  --- [CONFIG DEBUG] Zbudowano SQLALCHEMY_DATABASE_URI: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:39.638234255Z [inf]  --- [CONFIG DEBUG] Ustawiono CELERY_BEAT_DBURI na: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-12T20:18:39.638241122Z [inf]  --- [DEBUG] Dodano do sys.path: /app/local_libs
+2026-05-12T20:18:39.638248713Z [inf]  --- [CELERY_APP DEBUG] SYS.PATH na starcie: /app/local_libs
+2026-05-12T20:18:39.638255476Z [inf]  --- [CELERY_APP DEBUG] Przed wywołaniem create_app()...
+2026-05-12T20:18:39.638262450Z [inf]  --- Załadowano konfigurację produkcyjną (ProdConfig) ---
+2026-05-12T20:18:39.638269240Z [inf]  --- [PID: 1] START FABRYKI APLIKACJI (Debug: False) ---
+2026-05-12T20:18:39.638276066Z [inf]  INFO: Inicjalizacja PathFinder...
+2026-05-12T20:18:39.649981039Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:39.649999559Z [err]  Usage: celery [OPTIONS] COMMAND [ARGS]...
+2026-05-12T20:18:39.650006872Z [err]  Try 'celery --help' for help.
+2026-05-12T20:18:39.650011990Z [err]  
+2026-05-12T20:18:39.650017128Z [err]  Error: 
+2026-05-12T20:18:39.650021770Z [err]  Unable to load celery application.
+2026-05-12T20:18:39.650026641Z [err]  While trying to load the module celery_app.celery the following error occurred:
+2026-05-12T20:18:39.650031166Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:39.650035727Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 354, in _open_connection
+2026-05-12T20:18:39.650040888Z [err]      self._cmysql.connect(**cnx_kwargs)
+2026-05-12T20:18:39.650045055Z [err]  _mysql_connector.MySQLInterfaceError: Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:39.650049687Z [err]  
+2026-05-12T20:18:39.650054263Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:39.650058520Z [err]  
+2026-05-12T20:18:39.650062988Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:39.650067026Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:39.650071499Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:39.650075712Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.650080679Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:39.650085571Z [err]      return self.pool.connect()
+2026-05-12T20:18:39.650089693Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.650093849Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:39.651023356Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.651028653Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:39.651032375Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:39.651035989Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.651038918Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+2026-05-12T20:18:39.651042540Z [err]      rec = pool._do_get()
+2026-05-12T20:18:39.651045675Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:39.651049042Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:39.651052202Z [err]      with util.safe_reraise():
+2026-05-12T20:18:39.651055344Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:39.651058330Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:39.651061224Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:39.651064178Z [err]      return self._create_connection()
+2026-05-12T20:18:39.651067847Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.651071142Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:39.651074584Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:39.651077325Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.651080142Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:39.651083525Z [err]      self.__connect()
+2026-05-12T20:18:39.651086764Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:39.652227719Z [err]      with util.safe_reraise():
+2026-05-12T20:18:39.652232281Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:39.652236982Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:39.652240917Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:39.652244731Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:39.652252546Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.652256241Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:39.652278071Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:39.652282369Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.652285824Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:39.652290084Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:39.652294744Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.652305230Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:39.652309242Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:39.652314299Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:39.652320403Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:39.652321173Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.652326994Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:39.652328878Z [err]      self._open_connection()
+2026-05-12T20:18:39.653049980Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:39.653050992Z [err]      module = imp(module_name, package=package, **kwargs)
+2026-05-12T20:18:39.653055759Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:39.653060113Z [err]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.653062470Z [err]  mysql.connector.errors.DatabaseError: 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:39.653067615Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/utils/imports.py", line 109, in import_from_cwd
+2026-05-12T20:18:39.653067683Z [err]  
+2026-05-12T20:18:39.653072588Z [err]  The above exception was the direct cause of the following exception:
+2026-05-12T20:18:39.653085123Z [err]      return imp(module, package=package)
+2026-05-12T20:18:39.653089658Z [err]  
+2026-05-12T20:18:39.653092756Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.653096676Z [err]  Traceback (most recent call last):
+2026-05-12T20:18:39.653100285Z [err]    File "/usr/local/lib/python3.11/importlib/__init__.py", line 126, in import_module
+2026-05-12T20:18:39.653104400Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/bin/celery.py", line 141, in celery
+2026-05-12T20:18:39.653107348Z [err]      return _bootstrap._gcd_import(name[level:], package, level)
+2026-05-12T20:18:39.653110701Z [err]      app = find_app(app)
+2026-05-12T20:18:39.653114542Z [err]            ^^^^^^^^^^^^^
+2026-05-12T20:18:39.653118219Z [err]    File "/usr/local/lib/python3.11/site-packages/celery/app/utils.py", line 383, in find_app
+2026-05-12T20:18:39.653122310Z [err]      sym = symbol_by_name(app, imp=imp)
+2026-05-12T20:18:39.653125379Z [err]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.653128255Z [err]    File "/usr/local/lib/python3.11/site-packages/kombu/utils/imports.py", line 59, in symbol_by_name
+2026-05-12T20:18:39.654053369Z [err]      self._load_topology()
+2026-05-12T20:18:39.654059596Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.654063145Z [err]    File "/app/app/pathfinder_service.py", line 39, in _load_topology
+2026-05-12T20:18:39.654066693Z [err]    File "<frozen importlib._bootstrap>", line 1204, in _gcd_import
+2026-05-12T20:18:39.654071974Z [err]      porty = db.session.execute(porty_q).scalars().all()
+2026-05-12T20:18:39.654072842Z [err]    File "<frozen importlib._bootstrap>", line 1176, in _find_and_load
+2026-05-12T20:18:39.654079203Z [err]    File "<frozen importlib._bootstrap>", line 1147, in _find_and_load_unlocked
+2026-05-12T20:18:39.654080859Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.654084103Z [err]    File "<frozen importlib._bootstrap>", line 690, in _load_unlocked
+2026-05-12T20:18:39.654089280Z [err]    File "<frozen importlib._bootstrap_external>", line 940, in exec_module
+2026-05-12T20:18:39.654089756Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/scoping.py", line 778, in execute
+2026-05-12T20:18:39.654094552Z [err]    File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+2026-05-12T20:18:39.654098042Z [err]      return self._proxied.execute(
+2026-05-12T20:18:39.654100647Z [err]    File "/app/celery_app.py", line 23, in <module>
+2026-05-12T20:18:39.654106278Z [err]      flask_app = create_app()
+2026-05-12T20:18:39.654106765Z [err]             ^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.654111754Z [err]                  ^^^^^^^^^^^^
+2026-05-12T20:18:39.654115752Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2306, in execute
+2026-05-12T20:18:39.654118768Z [err]    File "/app/app/__init__.py", line 101, in create_app
+2026-05-12T20:18:39.654122134Z [err]      pathfinder_service.init_app(app)
+2026-05-12T20:18:39.654125188Z [err]    File "/app/app/pathfinder_service.py", line 24, in init_app
+2026-05-12T20:18:39.655176161Z [err]      return self._execute_internal(
+2026-05-12T20:18:39.655185406Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.655191282Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2181, in _execute_internal
+2026-05-12T20:18:39.655197790Z [err]      conn = self._connection_for_bind(bind)
+2026-05-12T20:18:39.655306362Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.655313902Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 2050, in _connection_for_bind
+2026-05-12T20:18:39.655319719Z [err]      return trans._connection_for_bind(engine, execution_options)
+2026-05-12T20:18:39.655325113Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.655331020Z [err]    File "<string>", line 2, in _connection_for_bind
+2026-05-12T20:18:39.655337058Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/state_changes.py", line 139, in _go
+2026-05-12T20:18:39.655342135Z [err]      ret_value = fn(self, *arg, **kw)
+2026-05-12T20:18:39.655347050Z [err]                  ^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.655352596Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/orm/session.py", line 1144, in _connection_for_bind
+2026-05-12T20:18:39.655357491Z [err]      conn = bind.connect()
+2026-05-12T20:18:39.655362717Z [err]             ^^^^^^^^^^^^^^
+2026-05-12T20:18:39.655368185Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3258, in connect
+2026-05-12T20:18:39.655373089Z [err]      return self._connection_cls(self)
+2026-05-12T20:18:39.655378367Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.655383461Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 147, in __init__
+2026-05-12T20:18:39.655389157Z [err]      Connection._handle_dbapi_exception_noconnection(
+2026-05-12T20:18:39.656247531Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 2422, in _handle_dbapi_exception_noconnection
+2026-05-12T20:18:39.656252557Z [err]      raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+2026-05-12T20:18:39.656256757Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 145, in __init__
+2026-05-12T20:18:39.656260633Z [err]      self._dbapi_connection = engine.raw_connection()
+2026-05-12T20:18:39.656264450Z [err]                               ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.656268035Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/base.py", line 3282, in raw_connection
+2026-05-12T20:18:39.656271722Z [err]      return self.pool.connect()
+2026-05-12T20:18:39.656275182Z [err]             ^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.656278853Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+2026-05-12T20:18:39.656282695Z [err]      return _ConnectionFairy._checkout(self)
+2026-05-12T20:18:39.656286212Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.656289632Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+2026-05-12T20:18:39.656292908Z [err]      fairy = _ConnectionRecord.checkout(pool)
+2026-05-12T20:18:39.656296203Z [err]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.656299978Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 712, in checkoINFO: Rozpoczynanie ładowania topologii (wersja ORM)...
+2026-05-12T20:18:39.656306829Z [err]  ut
+2026-05-12T20:18:39.656310079Z [err]      rec = pool._do_get()
+2026-05-12T20:18:39.656313409Z [err]            ^^^^^^^^^^^^^^
+2026-05-12T20:18:39.656316924Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 168, in _do_get
+2026-05-12T20:18:39.657583518Z [err]      with util.safe_reraise():
+2026-05-12T20:18:39.657588535Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:39.657592737Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:39.657597827Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+2026-05-12T20:18:39.657597996Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/impl.py", line 166, in _do_get
+2026-05-12T20:18:39.657602073Z [err]      return self._create_connection()
+2026-05-12T20:18:39.657606282Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.657610458Z [err]      self.dbapi_connection = connection = pool._invoke_creator(self)
+2026-05-12T20:18:39.657613004Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+2026-05-12T20:18:39.657617997Z [err]      return _ConnectionRecord(self)
+2026-05-12T20:18:39.657619522Z [err]                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.657624168Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.657627806Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+2026-05-12T20:18:39.657631003Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+2026-05-12T20:18:39.657634860Z [err]      self.__connect()
+2026-05-12T20:18:39.657638436Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+2026-05-12T20:18:39.657641684Z [err]      with util.safe_reraise():
+2026-05-12T20:18:39.657645348Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+2026-05-12T20:18:39.657649167Z [err]      raise exc_value.with_traceback(exc_tb)
+2026-05-12T20:18:39.659001082Z [err]      return dialect.connect(*cargs, **cparams)
+2026-05-12T20:18:39.659011406Z [err]  
+2026-05-12T20:18:39.659013094Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.659016666Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/abstracts.py", line 1605, in connect
+2026-05-12T20:18:39.659020332Z [err]  sqlalchemy.exc.DatabaseError: (mysql.connector.errors.DatabaseError) 2003 (HY000): Can't connect to MySQL server on 'mysql.railway.internal:3306' (111)
+2026-05-12T20:18:39.659022767Z [err]    File "/usr/local/lib/python3.11/site-packages/sqlalchemy/engine/default.py", line 616, in connect
+2026-05-12T20:18:39.659028787Z [err]      self._open_connection()
+2026-05-12T20:18:39.659029804Z [err]      return CMySQLConnection(*args, **kwargs)
+2026-05-12T20:18:39.659032094Z [err]  (Background on this error at: https://sqlalche.me/e/20/4xp6)
+2026-05-12T20:18:39.659032382Z [err]      return self.loaded_dbapi.connect(*cargs, **cparams)
+2026-05-12T20:18:39.659038313Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 360, in _open_connection
+2026-05-12T20:18:39.659039645Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.659041325Z [err]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2026-05-12T20:18:39.659047375Z [err]      raise get_mysql_exception(
+2026-05-12T20:18:39.659049006Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/connection_cext.py", line 142, in __init__
+2026-05-12T20:18:39.659050962Z [err]    File "/usr/local/lib/python3.11/site-packages/mysql/connector/pooling.py", line 322, in connect
+2026-05-12T20:18:39.659056142Z [err]      self.connect(**kwargs)
+2026-05-12T20:18:40.207515090Z [err]  Railway rate limit of 500 logs/sec reached for replica, update your application to reduce the logging rate. Messages dropped: 2193
+2026-05-13T20:27:10.881197070Z [err]  [2026-05-13 20:27:08,047] INFO in __init__: --- Aplikacja MES Parafina startuje ---
+2026-05-13T20:27:10.881202528Z [inf]  ENVIRONMENT: production
+2026-05-13T20:27:10.881208325Z [inf]  PREFERRED_URL_SCHEME: https
+2026-05-13T20:27:10.881213478Z [inf]  --- [CONFIG DEBUG] Zbudowano SQLALCHEMY_DATABASE_URI: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-13T20:27:10.881217660Z [inf]  --- [CONFIG DEBUG] Ustawiono CELERY_BEAT_DBURI na: mysql+mysqlconnector://root:kBnFdpbmHkhsfZqSjjdzUaldZoEGwaVN@mysql.railway.internal/mes_parafina_db?charset=utf8mb4
+2026-05-13T20:27:10.881221609Z [inf]  --- [DEBUG] Dodano do sys.path: /app/local_libs
+2026-05-13T20:27:10.881225458Z [inf]  --- [CELERY_APP DEBUG] SYS.PATH na starcie: /app/local_libs
+2026-05-13T20:27:10.881229019Z [inf]  --- [CELERY_APP DEBUG] Przed wywołaniem create_app()...
+2026-05-13T20:27:10.881233307Z [inf]  --- Załadowano konfigurację produkcyjną (ProdConfig) ---
+2026-05-13T20:27:10.881238056Z [inf]  --- [PID: 1] START FABRYKI APLIKACJI (Debug: False) ---
+2026-05-13T20:27:10.881241506Z [inf]  INFO: Inicjalizacja PathFinder...
+2026-05-13T20:27:12.807931723Z [err]  [2026-05-13 20:27:12,787: INFO/MainProcess] beat: Starting...
+2026-05-13T20:27:12.807937942Z [err]  [2026-05-13 20:27:12,790: INFO/MainProcess] setup_schedule
+2026-05-13T20:27:12.807942808Z [err]  [2026-05-13 20:27:12,790: INFO/MainProcess] Writing entries...
+2026-05-13T20:27:13.195658928Z [err]  [2026-05-13 20:27:13,121: ERROR/MainProcess] Cannot add entry 'celery.backend_cleanup' to database schedule: AttributeError("'zoneinfo.ZoneInfo' object has no attribute 'zone'"). Contents: {'task': 'celery.backend_cleanup', 'schedule': <crontab: 0 4 * * * (m/h/dM/MY/d)>, 'options': {'expires': 43200}}
+2026-05-13T20:27:13.195669024Z [err]  
+2026-05-13T20:27:13.636804027Z [err]  [2026-05-13 20:27:13,625: INFO/MainProcess] Scheduler: Sending due task read-sensors-periodic (app.tasks.read_sensors_task)
+2026-05-13T20:27:13.685150866Z [err]  [2026-05-13 20:27:13,676: INFO/MainProcess] Writing entries...
+2026-05-13T20:27:14.222493279Z [err]  [2026-05-13 20:27:14,010: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:15.211770418Z [err]  [2026-05-13 20:27:15,132: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:16.241740161Z [err]  [2026-05-13 20:27:16,231: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:17.322152015Z [err]  [2026-05-13 20:27:17,317: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:19.487575842Z [err]  [2026-05-13 20:27:19,485: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:20.578415576Z [err]  [2026-05-13 20:27:20,572: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:21.679105101Z [err]  [2026-05-13 20:27:21,669: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:22.758450219Z [err]  [2026-05-13 20:27:22,751: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:23.858107636Z [err]  [2026-05-13 20:27:23,850: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:24.995683784Z [err]  [2026-05-13 20:27:24,929: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:26.029759363Z [err]  [2026-05-13 20:27:26,007: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:27.096862839Z [err]  [2026-05-13 20:27:27,093: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:28.357190961Z [err]  [2026-05-13 20:27:28,198: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:29.351201671Z [err]  [2026-05-13 20:27:29,286: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:30.375424316Z [err]  [2026-05-13 20:27:30,372: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:31.456569807Z [err]  [2026-05-13 20:27:31,455: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:32.549300114Z [err]  [2026-05-13 20:27:32,546: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:33.635422671Z [err]  [2026-05-13 20:27:33,633: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:34.741421080Z [err]  [2026-05-13 20:27:34,723: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:35.810007709Z [err]  [2026-05-13 20:27:35,805: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:36.901266235Z [err]  [2026-05-13 20:27:36,891: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:37.973298387Z [err]  [2026-05-13 20:27:37,969: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:39.063716408Z [err]  [2026-05-13 20:27:39,059: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:40.155059147Z [err]  [2026-05-13 20:27:40,146: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:41.437551171Z [err]  [2026-05-13 20:27:41,233: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:42.438835400Z [err]  [2026-05-13 20:27:42,311: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:43.496563944Z [err]  [2026-05-13 20:27:43,402: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:45.583874177Z [err]  [2026-05-13 20:27:45,580: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:46.671232703Z [err]  [2026-05-13 20:27:46,669: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:47.767363636Z [err]  [2026-05-13 20:27:47,761: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:51.038099167Z [err]  [2026-05-13 20:27:51,034: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
+2026-05-13T20:27:52.132282601Z [err]  [2026-05-13 20:27:52,127: INFO/MainProcess] Scheduler: Sending due task check-alarms-periodic (app.tasks.check_alarms_task)
